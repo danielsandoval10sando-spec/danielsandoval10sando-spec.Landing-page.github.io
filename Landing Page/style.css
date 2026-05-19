@@ -1,0 +1,311 @@
+body{
+    text-align: center;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.header-1{
+    background-color: rgb(3, 127, 61);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+}
+
+.contenedor-cajas{
+    gap: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+    .caja{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0px;
+        margin: 0px 30px 0px 0 30px;
+        flex-grow: 1;
+        width: 400px;
+        height: 400px;
+        padding: 0 100px 0 100px;
+        align-content: center;
+    }
+
+        .c1{
+            background-color: rgb(255, 255, 255);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: left; font-size: large;
+        }
+
+        .c2{
+            background-color: rgb(255, 255, 255);
+            background-image: url(img/funda-frutas-eco.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+.contenedor-cajas-2{
+    gap: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tipografia-pequeña{
+    font-size: 10%;
+        color: rgb(255, 255, 255);
+}
+
+    .cajaA{
+        flex-grow: 5;
+        height: 80px;
+        align-content: center;
+        text-align: center;
+    }
+
+        .c3{
+            background-color: rgb(255, 255, 255);
+            background-image: url(img/patrones-eco-green2.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+
+.contenedor-cajas-3{
+    gap: 160px;
+    margin-top: 30px;
+    margin-bottom: 8px;
+    margin-right: 60px;
+    margin-left: 60px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+    .cajaB{
+        flex-grow: 5;
+        height: 250px;
+        width: 200px;
+        align-content: center;
+    }
+
+.c4{
+    background-color: rgb(255, 255, 255);
+    background-image: url(img/icono-salud.png);
+            background-repeat: no-repeat;
+            background-size: calc(240px);
+}
+
+.c5{
+    background-color: rgb(255, 255, 255);
+    background-image: url(img/icono-frutas-variedad.png);
+            background-repeat: no-repeat;
+            background-size: calc(240px);
+}
+
+.c6{
+    background-color: rgb(255, 255, 255);
+    background-image: url(img/icono-\ sostenible-eco.png);
+            background-repeat: no-repeat;
+            background-size: calc(240px);
+}
+
+.contenedor-cajas-4{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 130px;
+    margin: 0px 30px 10px 65px;
+}
+
+    .cajaC{
+        flex-grow: 1;
+        height: 320px;
+        width: 300px;
+        padding: 0 20px 0 20px;
+        align-content: center;
+    }
+
+
+
+
+.c7{
+    background-color: #6ba368;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: x-large;
+            text-align: left;
+}
+
+.c8{
+    background-color: #6ba368;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: x-large;
+            text-align: left;
+}
+
+.c9{
+    background-color: #6ba368;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: x-large;
+            text-align: left;
+}
+
+.contenedor-cajas-5{
+    gap: 5px;
+    margin-top: 30px;
+    margin-bottom: 5px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tipografia-pequeña{
+    font-size: 25px;
+}
+
+    .cajaD{
+        flex-grow: 5;
+        height: 80px;
+        align-content: center;
+        text-align: center;
+    }
+
+        .c10{
+            background-color: rgb(179, 41, 55);
+            background-image: url(img/patrones-eco-green2.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+.contenedor-cajas-6{
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 0px;
+    margin-right: 0px;
+    margin-left: 0px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+    .cajaE{
+        flex-grow: 5;
+        height: 250px;
+        width: 350px;
+        align-content: center;
+    }
+
+.c11{
+    background-color: rgb(202, 108, 36);
+    background-image: url(img/fresh-tomatoes-in-the-garden-in-a-sunny-day-organic-tomatoes-in-greenhouse-vegetable-growing-concept-photo.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+}
+
+.c12{
+    background-color: rgb(203, 61, 39);
+    background-image: url(img/pepinos-2.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+}
+
+.c13{
+    background-color: rgb(198, 42, 25);
+    background-image: url(img/zanahoria-organica.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+}
+
+.contenedor-cajas-7{
+    gap: 30px;
+    margin-top: 0px;
+    margin-bottom: 8px;
+    margin-right: 0px;
+    margin-left: 0px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+    .cajaF{
+        flex-grow: 5;
+        height: 250px;
+        width: 350px;
+        align-content: center;
+        padding: 0px 20px 20px 20px;
+    }
+
+.c14{
+    background-color: #0d2d27;
+    color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: x-large;
+            text-align: left;
+}
+
+.c15{
+    background-color: #0d2d27;
+        color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: x-large;
+            text-align: left;
+}
+
+.c16{
+    background-color: #0d2d27;
+        color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: x-large;
+            text-align: left;
+}
+
+.contenedor-cajas-8{
+    background-image: url(img/frutas-2.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+    background-color: rgb(225, 176, 0);
+    min-height: 720px;
+    /*FLEX BOX*/
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+    .cajaG{
+    padding: 30px;
+    height: 300px;
+    width: 500px;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+.c17{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center; font-size: x-large;
+}
+
+.footer-ultimo{
+    background-image: url(img/simbolo.png);
+            background-repeat: no-repeat;
+            background-size: calc(500px);
+    background-color:#0d2d27;
+    color: #fff;
+padding: 0px 0px 0px 100px;
+    padding-bottom: 40px;
+    padding-right: 20px;
+    padding-top: 60px;
+    text-align: left;
+}
+
+h4{
+    font-size: medium;
+    text-align: end;
+}
